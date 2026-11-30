@@ -859,7 +859,8 @@
       .topbar { font-size: .78rem; }
       .logo { width: 200px; height: auto; }
     }
-  </style>
+  .skip-link{position:absolute;left:-9999px;top:0}.skip-link:focus{left:10px;top:10px;background:#fff;color:#0a1628;padding:10px 14px;z-index:999;border:2px solid #0a1628}
+</style>
 
   <!-- SCHEMA MARKUP -->
   <script type="application/ld+json">{
@@ -1207,6 +1208,7 @@
 </head>
 
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
   <!-- ANNOUNCEMENT BAR -->
   <div class="topbar" aria-label="Site announcement">
@@ -1244,7 +1246,9 @@
       <a href="/walk-in-tub-installation-new-york/">Installation</a>
       <a href="/walk-in-tubs-nyc/">NYC</a>
       <a href="/walk-in-tubs-long-island/">Long Island</a>
+      <a href="/upstate-new-york-walk-in-tubs/">Upstate</a>
       <a href="/paying-for-a-walk-in-tub-new-york/">Paying</a>
+      <a href="/blog/">Guides</a>
       <a href="#choices">Tubs vs. Showers</a>
       <a href="#hydro">Hydrotherapy</a>
       <a href="#fit">Sizing &amp; Layout</a>
@@ -1263,6 +1267,7 @@
     </div>
   </div>
 
+  <main id="main">
   <!-- HERO -->
   <section class="hero-wrap" aria-labelledby="hero-heading">
     <div class="hero-inner">
@@ -1342,6 +1347,10 @@
 
   <!-- PAGE BODY -->
   <div class="page-body">
+    <aside class="fall-note" aria-label="Why plan ahead" style="max-width:820px;margin:28px auto 0;padding:18px 20px;background:#fff;border:1px solid #dce6f5;border-left:6px solid #e8a020;border-radius:12px;font-size:1.08rem;line-height:1.6;color:#0d1a2e">
+      <p style="margin:0 0 8px"><strong>Why New York families plan before a fall, not after.</strong> No bathroom can be made perfectly safe. But the CDC reports that more than one in four adults 65 and older fall each year, and that medical care for nonfatal falls cost about $80 billion in 2020. A lower step-in, a seat and well-placed grab bars are designed to help reduce the risk where most bathroom injuries happen, in or near the tub or shower.</p>
+      <p style="margin:0;font-size:1rem">Sources: <a href="https://www.cdc.gov/falls/data-research/facts-stats/index.html" rel="noopener">CDC Older Adult Falls</a>, <a href="https://stacks.cdc.gov/view/cdc/164641" rel="noopener">CDC medical cost of falls (2020)</a>, <a href="https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6022a1.htm" rel="noopener">CDC MMWR on bathroom injuries</a>.</p>
+    </aside>
 
     <!-- WHY NEW YORK -->
     <section class="section" id="why">
@@ -1930,7 +1939,7 @@
           </div>
         </div>
 
-        <!-- EMAILJS FORM — SPAM-HARDENED -->
+        <!-- QUOTE FORM, delivered through /assets/lead-send.js -->
         <aside class="form-card" aria-label="Free quote request form">
           <h3>Get My Free NY Quote</h3>
           <p class="form-sub">Walk-in tubs &amp; roll-in showers, all 62 New York counties</p>
@@ -1940,7 +1949,7 @@
             <input type="hidden" name="source_site" value="walkintubny.com" />
             <input type="hidden" id="js_check_field" name="_js_check" value="" />
 
-            <!-- HONEYPOT — Layer 1 spam protection -->
+            <!-- HONEYPOT , Layer 1 spam protection -->
             <div class="ohnohoney" aria-hidden="true">
               <label for="winnie">Leave this empty</label>
               <input type="text" id="winnie" name="winnie" tabindex="-1" autocomplete="off" />
@@ -2033,6 +2042,7 @@
   </div><!-- /page-body -->
 
   <!-- FOOTER -->
+  </main>
   <footer>
     <div class="footer-inner">
       <div class="bbb-fbrand">
@@ -2056,11 +2066,15 @@
           <a href="#faq">FAQ</a>
           <a href="#contact">Request Info</a>
           <a href="#resources">Helpful Resources</a>
-          <a href="blog.html">Walk In Tub NY Blog</a>
+          <a href="/blog/">Walk In Tub NY Blog</a>
           <a href="/walk-in-tub-installation-new-york/">Walk-In Tub Installation in New York</a>
           <a href="/walk-in-tubs-nyc/">Walk-In Tubs in NYC</a>
           <a href="/walk-in-tubs-long-island/">Walk-In Tubs on Long Island</a>
           <a href="/paying-for-a-walk-in-tub-new-york/">Paying for a Walk-In Tub in New York</a>
+          <a href="/co-op-board-walk-in-tub-approval/">Co-op Board Approval in NYC</a>
+          <a href="/upstate-new-york-walk-in-tubs/">Walk-In Tubs in Upstate New York</a>
+          <a href="/accessibility/">Accessibility</a>
+          <a href="/privacy/">Privacy</a>
         </div>
         <div class="sitemap-col">
           <div class="sitemap-head">Aging Safely Baths</div>
@@ -2104,7 +2118,8 @@
     </div>
   </div>
 
-  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script>window.emailjs={init:function(){},sendForm:function(){return Promise.reject(new Error("lead router not loaded"))}};</script>
+  <script src="/assets/lead-send.js"></script>
   <script>
     document.addEventListener("DOMContentLoaded", function () {
       const EMAILJS_PUBLIC_KEY  = "alWutsHLG6c3h9P2j";
@@ -2119,10 +2134,10 @@
 
       emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY });
 
-      // --- Layer 2: Time-trap — record page load time ---
+      // --- Layer 2: Time-trap , record page load time ---
       const pageLoadTime = Date.now();
 
-      // --- Layer 3: JS-check field — bots that skip JS execution leave this blank ---
+      // --- Layer 3: JS-check field , bots that skip JS execution leave this blank ---
       const jsCheckField = document.getElementById("js_check_field");
       if (jsCheckField) {
         jsCheckField.value = "js_ok_" + Math.floor(pageLoadTime / 1000);
@@ -2137,7 +2152,7 @@
         // --- Layer 1: Honeypot check ---
         const honeypot = form.querySelector('input[name="winnie"]');
         if (honeypot && honeypot.value !== "") {
-          // Silent fake-success — do not alert bots
+          // Silent fake-success , do not alert bots
           if (statusEl) {
             statusEl.style.color = "#34d399";
             statusEl.textContent = "✓ Request received! A specialist will follow up shortly.";
@@ -2146,7 +2161,7 @@
           return;
         }
 
-        // --- Layer 2: Time-trap check — reject if submitted in under 3 seconds ---
+        // --- Layer 2: Time-trap check , reject if submitted in under 3 seconds ---
         const elapsed = (Date.now() - pageLoadTime) / 1000;
         if (elapsed < 3) {
           if (statusEl) {
@@ -2185,7 +2200,7 @@
           return;
         }
 
-        // --- Layer 5: Submit throttle — 8 second cooldown ---
+        // --- Layer 5: Submit throttle , 8 second cooldown ---
         const now = Date.now();
         if (now - lastSubmitTime < 8000) {
           if (statusEl) {
@@ -2196,7 +2211,7 @@
         }
         lastSubmitTime = now;
 
-        // All checks passed — proceed
+        // All checks passed , proceed
         if (submitBtn) { submitBtn.disabled = true; }
         if (statusEl) {
           statusEl.style.color = "#60a5fa";
@@ -2230,5 +2245,7 @@
     });
   </script>
 
+<script src="/assets/a11y.js?v=1" defer></script>
+<script src="/assets/bot.js?v=1" defer data-config="/assets/bot-config.json?v=1" data-core="/assets/bot-core.json?v=1"></script>
 </body>
 </html>

@@ -1,25 +1,30 @@
 # Walk In Tub NY (walkintubny.com)
 
-> Walk-in tubs and roll-in showers for New York homes: New York City, Long Island and the rest of the state. An Aging Safely Baths website. Phone 1-888-779-2284.
+> Walk-in tubs and roll-in showers for New York homes: New York City, Long Island, upstate and the rest of the state. An Aging Safely Baths website. Phone 1-888-779-2284.
 
 ## Key facts
 
-- Business: Aging Safely Baths (Aging Safely Baths & More, LLC), Denver, Colorado. In business since 2011, BBB A+ accredited since 2012.
+- Business: Aging Safely Baths (Aging Safely Baths & More, LLC), Denver, Colorado. In business since 2012, BBB A+ accredited since 2012.
 - Phone 1-888-779-2284 (BATH), sales@agingsafelybaths.com, 7am to 8pm Mountain time, 7 days.
-- Pricing: Aging Safely Baths does not publish installation prices. Your installed price depends on your bathroom and the tub or shower you choose; call for a free written quote.
-- Process: itemized written quote by phone or from photos, with no high-pressure sales visit. After the customer chooses a system and places a deposit, a factory-certified tech does a full in-person site visit (measurements, photos, options, questions) before installation. Most installs take 1 day.
-- Factory-certified installers in all 50 states; supply-only shipping to all 50 states and Canada.
-- Warranty: lifetime shell on tubs; 30 years on Bestbath showers.
+- Service: installation by factory-certified installers in all 50 US states, including all 62 New York counties; supply-only delivery to Canada.
+- Brands: Hydro Dimensions (preferred tubs, lifetime warranty on the tub), Bestbath (preferred showers, the only fully USA-made line carried), Ella's Bubbles (authorized dealer since 2012), Meditub, Rane (Bestbath) and ANZZI.
+- Pricing: no installed or supply-only prices are published. Every installation is quoted for the specific bathroom and model; call for a free quote.
+- Quotes: by phone, by the quote form, or from photos. After the customer chooses a tub or shower, a factory-certified tech does a full site visit before installation. Most installs take 1 day.
+- No bathing product can eliminate fall risk; products are designed to help reduce it. Talk to a doctor or occupational therapist about your needs.
 - Machine-readable business facts: https://www.agingsafelybaths.com/facts.json
 
 ## Pages
 
-- [Walk-In Tubs in New York](https://walkintubny.com/): Overview for New York State: tubs vs showers, hydrotherapy, sizing, installation, pricing, service areas, FAQ and quote form.
-- [Walk-In Tub Installers in New York](https://walkintubny.com/walk-in-tub-installation-new-york/): How installation works step by step, the in-person site visit, installed prices, NYC DOB and Long Island permit basics, how to vet an installer, tub-shower combos and repairs.
-- [Walk-In Tubs in NYC](https://walkintubny.com/walk-in-tubs-nyc/): Fitting a walk-in tub in city apartments and houses in all five boroughs, delivery-path measuring, DOB ordinary plumbing work, co-op alteration agreements, NYC's 25% upfront payment guideline, NYC Aging home modification help.
-- [Walk-In Tubs on Long Island](https://walkintubny.com/walk-in-tubs-long-island/): Nassau and Suffolk house styles, village and town plumbing permits, water heater sizing, and programs to ask about (VA HISA, RESTORE, Access to Home, EISEP).
-- [Paying for a Walk-In Tub in New York: Grants and Programs](https://walkintubny.com/paying-for-a-walk-in-tub-new-york/): Access to Home (up to $25,000 per home; 203 homes and $15,354 average project in 2024-25), Access to Home for Heroes and Medicaid tracks, RESTORE, Medicaid E-Mods ($15,000 cap), EISEP, NYC Aging home modifications, VA HISA/SAH/SHA (FY2027), Medicare and IRS rules, and the order to apply.
-- [Walk In Tub NY Blog](https://walkintubny.com/blog.html): Cost, tub vs shower, funding ideas, fall-prevention checklist and measuring guide.
+- [Walk-In Tubs in New York](https://walkintubny.com/): Overview for New York State: tubs vs showers, hydrotherapy, sizing, installation, service areas, FAQ and quote form.
+- [Walk-In Tub Installers in New York](https://walkintubny.com/walk-in-tub-installation-new-york/): How installation works step by step, the site visit, NYC DOB and Long Island permit basics, how to vet an installer, tub-shower combos and repairs.
+- [Walk-In Tubs in NYC](https://walkintubny.com/walk-in-tubs-nyc/): Fitting a walk-in tub in city apartments and houses in all five boroughs, delivery-path measuring, DOB ordinary plumbing work, co-op alteration agreements, NYC Aging home modification help.
+- [Co-op Board Approval for a Walk-In Tub in NYC](https://walkintubny.com/co-op-board-walk-in-tub-approval/): Alteration agreements plus disability rights: NYC Human Rights Law cooperative dialogue and written final determination, who pays (co-op/condo owners pay inside the unit; boards pay common areas; NYC landlords generally pay for tenant accommodations unless undue hardship), what HUD/DOJ guidance lets a provider ask for, a request template, and the NYC Commission on Human Rights (212-416-0197 or 311; 1-year filing window).
+- [Walk-In Tubs on Long Island](https://walkintubny.com/walk-in-tubs-long-island/): Nassau and Suffolk house styles, village and town plumbing permits, water heater sizing, and programs to ask about.
+- [Walk-In Tubs in Upstate New York](https://walkintubny.com/upstate-new-york-walk-in-tubs/): Upstairs-only bathrooms in older farmhouses, well water and septic checks, winter inlet water and a hot-water calculator, lake-effect scheduling, NY Connects (800-342-9871), county Offices for the Aging, USDA Section 504 and VA HISA.
+- [Paying for a Walk-In Tub in New York: Grants and Programs](https://walkintubny.com/paying-for-a-walk-in-tub-new-york/): Access to Home, RESTORE, Medicaid E-Mods, EISEP, NYC Aging home modifications, VA HISA/SAH/SHA (FY2027), Medicare and IRS rules, and the order to apply.
+- [Walk In Tub NY Guides](https://walkintubny.com/blog/): Cost factors, tub vs shower, funding ideas, fall-prevention checklist and measuring guide.
+- [Accessibility statement](https://walkintubny.com/accessibility/): WCAG 2.2 AA goal, known limits, help by phone or email.
+- [Privacy policy](https://walkintubny.com/privacy/): quote form data, delivered through the company's own secure lead system.
 
 ## Main site
 

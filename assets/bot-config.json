@@ -1,0 +1,272 @@
+{
+ "character": {
+  "name": "Lou",
+  "role": "New York bathroom planning helper",
+  "greeting": "Hey there, I'm Lou. Whether it's a prewar co-op in Manhattan, a Cape on Long Island or a farmhouse upstate, I can help you think through a walk-in tub or an easier shower. What's going on with your bathroom?",
+  "bubble": "Hi, I'm Lou. Co-op, house or farmhouse? I can help.",
+  "colors": {
+   "skin": "#b9805f",
+   "hair": "#3b3430",
+   "outfit": "#1d3f73",
+   "accent": "#e8a020"
+  },
+  "hairStyle": "short",
+  "accessory": "cap",
+  "faceShape": "square"
+ },
+ "phone": "1-888-779-2284",
+ "quoteUrl": "/#contact",
+ "quickReplies": [
+  "How do quotes work?",
+  "My co-op board",
+  "Upstate farmhouse",
+  "Help paying in New York",
+  "Talk to a person"
+ ],
+ "fallbackReplies": [
+  "How do quotes work?",
+  "Help paying in New York",
+  "Walk-in tub or shower?",
+  "Talk to a person"
+ ],
+ "siteKB": [
+  {
+   "id": "service-area",
+   "patterns": [
+    "do you serve new york",
+    "do you install in my county",
+    "do you come to buffalo",
+    "do you serve nyc",
+    "where in new york do you install",
+    "do you install near me",
+    "do you install in buffalo",
+    "rochester syracuse albany"
+   ],
+   "answer": "Yes. We serve all 62 New York counties, from the five boroughs and Long Island to the Hudson Valley, Western New York and the North Country, with factory-certified installers. Call {phone} or <a href=\"{quote}\">ask for a free quote</a>.",
+   "followups": [
+    "How do quotes work?",
+    "Upstate farmhouse"
+   ]
+  },
+  {
+   "id": "coop-board",
+   "patterns": [
+    "my co-op board",
+    "co-op board approval",
+    "alteration agreement",
+    "condo board walk in tub",
+    "does my building need to approve",
+    "board package"
+   ],
+   "priority": 1,
+   "answer": "Most NYC co-ops and condos treat a tub swap as an alteration, so plan on an alteration agreement, insurance certificates and a licensed plumber. If the tub is needed because of a disability, the city's Human Rights Law adds rights. Our guide to <a href=\"/co-op-board-walk-in-tub-approval/\">co-op board approval</a> explains it, with a request template.",
+   "followups": [
+    "Who pays in a co-op?",
+    "What if the board says no?"
+   ]
+  },
+  {
+   "id": "coop-pays",
+   "patterns": [
+    "who pays in a co-op",
+    "does the board pay",
+    "who pays for the tub in a condo",
+    "shareholder pays"
+   ],
+   "answer": "In a co-op or condo, the owner usually pays for changes inside the unit, and the board pays only for common areas. See <a href=\"/co-op-board-walk-in-tub-approval/#pay\">who pays, by housing type</a>. This is general information, not legal advice.",
+   "followups": [
+    "Help paying in New York",
+    "My co-op board"
+   ]
+  },
+  {
+   "id": "coop-no",
+   "patterns": [
+    "what if the board says no",
+    "board denied",
+    "co-op refused",
+    "building said no"
+   ],
+   "answer": "Ask for the decision in writing, look at whether the objection can be solved, and if you believe it is unfair, the NYC Commission on Human Rights takes calls at (212) 416-0197 or 311. Details are in our <a href=\"/co-op-board-walk-in-tub-approval/#no\">co-op guide</a>. A housing lawyer can advise on your case.",
+   "followups": [
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "rental-condo",
+   "patterns": [
+    "i rent my apartment",
+    "my landlord",
+    "rent stabilized",
+    "can my landlord say no",
+    "tenant walk in tub"
+   ],
+   "answer": "In New York City, the Human Rights Law generally puts the cost of reasonable accommodations on the housing provider unless it proves undue hardship. Outside the city, federal law usually puts the cost on the tenant. Read <a href=\"/co-op-board-walk-in-tub-approval/#pay\">who pays in a rental</a>, then talk to your landlord in writing.",
+   "followups": [
+    "My co-op board",
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "walkup-delivery",
+   "patterns": [
+    "walk up apartment",
+    "narrow stairs",
+    "freight elevator",
+    "will it fit through my door",
+    "prewar building",
+    "elevator too small"
+   ],
+   "answer": "In the city, the trip to the bathroom is usually the tight spot, not the bathroom. Measure the stair turns, the elevator cab and the bathroom door. Our <a href=\"/walk-in-tubs-nyc/\">NYC guide</a> has a measuring table, and you can send photos for a virtual quote.",
+   "followups": [
+    "Send photos?",
+    "My co-op board"
+   ]
+  },
+  {
+   "id": "dob-permit",
+   "patterns": [
+    "dob permit",
+    "department of buildings",
+    "do i need a permit in nyc",
+    "licensed master plumber"
+   ],
+   "answer": "A like-for-like tub swap in NYC is usually ordinary plumbing work that a Licensed Master Plumber reports to the Department of Buildings. Moving drains can need a filed application. See <a href=\"/walk-in-tub-installation-new-york/\">installation in New York</a>.",
+   "followups": [
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "long-island",
+   "patterns": [
+    "long island",
+    "nassau county",
+    "suffolk county",
+    "village permit"
+   ],
+   "answer": "On Long Island, house styles and village or town plumbing permits shape the job. Our <a href=\"/walk-in-tubs-long-island/\">Long Island guide</a> covers both.",
+   "followups": [
+    "How do quotes work?",
+    "Help paying in New York"
+   ]
+  },
+  {
+   "id": "upstate",
+   "patterns": [
+    "upstate farmhouse",
+    "upstate new york",
+    "old farmhouse",
+    "bathroom only upstairs",
+    "rural new york home"
+   ],
+   "answer": "Upstate, the house matters most: an upstairs-only bathroom, a well and septic, and cold winter water. Our <a href=\"/upstate-new-york-walk-in-tubs/\">upstate guide</a> walks through each, with a winter hot-water calculator.",
+   "followups": [
+    "Well water?",
+    "Enough hot water in winter?"
+   ]
+  },
+  {
+   "id": "well-water",
+   "patterns": [
+    "well water",
+    "private well",
+    "iron in my water",
+    "septic system",
+    "septic tank"
+   ],
+   "answer": "A walk-in tub works on a well. Check flow from your pump and pressure tank, filter sediment, and wipe the door seal after each bath. If your septic system is old or has backed up, have it checked first. See <a href=\"/upstate-new-york-walk-in-tubs/#well\">well and septic tips</a>.",
+   "followups": [
+    "Enough hot water in winter?"
+   ]
+  },
+  {
+   "id": "water-heater",
+   "patterns": [
+    "enough hot water in winter",
+    "water heater big enough",
+    "run out of hot water",
+    "hot water calculator"
+   ],
+   "priority": 1,
+   "answer": "Winter water comes in colder, so each bath takes more from the tank. Try our <a href=\"/upstate-new-york-walk-in-tubs/#hw-tool\">winter hot-water check</a> with your own numbers, and we'll look at your heater as part of planning.",
+   "followups": [
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "paying",
+   "patterns": [
+    "help paying in new york",
+    "new york grants",
+    "access to home",
+    "restore program",
+    "eisep",
+    "ny medicaid waiver",
+    "is there help paying for a walk in tub",
+    "help paying for a walk in tub"
+   ],
+   "priority": 1,
+   "answer": "New York has several programs to ask about: Access to Home, RESTORE, Medicaid environmental modifications, EISEP through your county Office for the Aging, and VA grants for veterans. Our <a href=\"/paying-for-a-walk-in-tub-new-york/\">New York funding guide</a> explains each and the order to apply.",
+   "followups": [
+    "Who do I call first?",
+    "Does Medicare help?"
+   ]
+  },
+  {
+   "id": "ny-connects",
+   "patterns": [
+    "who do i call first",
+    "office for the aging",
+    "ny connects",
+    "aging services new york",
+    "nyc aging"
+   ],
+   "answer": "NY Connects is a free statewide line at 800-342-9871 that routes you to local help, including your county Office for the Aging. In the city, NYC Aging runs a home modification program for eligible residents 62 and older. See <a href=\"/paying-for-a-walk-in-tub-new-york/\">our funding guide</a>.",
+   "followups": [
+    "Help paying in New York"
+   ]
+  },
+  {
+   "id": "winter-install",
+   "patterns": [
+    "install in winter",
+    "snow storm",
+    "lake effect",
+    "do you install in january"
+   ],
+   "answer": "We install year-round. Upstate we plan around big storms, so a clear driveway and path matter, and a lake-effect storm can push a date by a day or two. Tell us if a hospital discharge sets your timeline.",
+   "followups": [
+    "Lead time?",
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "guides",
+   "patterns": [
+    "more guides",
+    "articles",
+    "blog",
+    "measuring guide",
+    "fall prevention checklist"
+   ],
+   "answer": "Our <a href=\"/blog/\">New York guides</a> cover cost factors, tub vs shower, measuring and a fall-prevention checklist.",
+   "followups": [
+    "Walk-in tub or shower?"
+   ]
+  },
+  {
+   "id": "first-floor",
+   "patterns": [
+    "stairs are hard",
+    "add a first floor bathroom",
+    "cant do stairs",
+    "bathroom downstairs"
+   ],
+   "answer": "If stairs are the real problem, a first-floor bathroom may matter more than the tub choice. An occupational therapist can help you decide. Read <a href=\"/upstate-new-york-walk-in-tubs/#upstairs\">what to do when the only bath is upstairs</a>.",
+   "followups": [
+    "Walk-in tub or shower?",
+    "Talk to a person"
+   ]
+  }
+ ]
+}
