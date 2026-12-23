@@ -31,6 +31,22 @@
  ],
  "siteKB": [
   {
+   "id": "local-supply-only",
+   "patterns": [
+    "can i use my own plumber",
+    "supply only",
+    "buy just the tub",
+    "can i install it myself",
+    "diy walk in tub",
+    "tub only price"
+   ],
+   "answer": "Yes. You can buy the tub alone and have it shipped, or have us install it. Who may do the plumbing depends on local rules, so read our <a href=\"/supply-only-walk-in-tub-new-york/\">supply-only guide for New York</a> first. Tub prices are listed at <a href=\"https://walkintubs4less.com/prices/\">WalkInTubs4Less.com</a>.",
+   "followups": [
+    "Who pays in a co-op?",
+    "What if the board says no?"
+   ]
+  },
+  {
    "id": "service-area",
    "patterns": [
     "do you serve new york",
